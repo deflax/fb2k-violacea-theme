@@ -1,4 +1,4 @@
 used custom colours, imagined by deflax :D
 
-- bear violet
+- violacea violet
 - dvaiska green
