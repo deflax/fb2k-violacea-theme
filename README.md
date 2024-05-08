@@ -1,6 +1,6 @@
 # fb2k-violacea-theme
 
-![fb2k-violacea](https://github.com/deflax/fb2k-violacea-theme/blob/main/screenshot.png?raw=true)
+![fb2k-violacea](https://git.deflax.net/deflax/fb2k-violacea-theme/raw/branch/main/screenshot.png)
 
 Custom theme with waveform seekbar for foobar2000
 
