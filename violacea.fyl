@@ -1,0 +1,148 @@
+{
+    "Name": "fooyin",
+    "Theme": "AAAAAQAAAAAAAAAA/////wAAAAAZAAAABQAAAAAB//////////8AAAAAAAEAAAAAAf//f39/f39/AAAAAAAFAAAAAQH//zU1NTU1NQAAAAAABQAAAAIB//9aWlpaWloAAAAAAAUAAAADAf//S0tLS0tLAAAAAAAFAAAABAH//yMjIyMjIwAAAAAABQAAAAUB//8tLS0tLS0AAAAAAAUAAAAGAf//AADGxgAAAAAAAAABAAAABgH//39/f39/fwAAAAAABQAAAAcB/////wAAAAAAAAAAAAUAAAAIAf//////////AAAAAAABAAAACAH//39/f39/fwAAAAAABQAAAAkB//8qKioqKioAAAAAAAUAAAAKAf//AAAAAAAAAAAAAAAFAAAACwH//xQUFBQUFAAAAAAABQAAAAwB//+EhAQE2dkAAAAAAAEAAAAMAf//UFBQUFBQAAAAAAAFAAAADQH//////////wAAAAAAAQAAAA0B//9/f39/f38AAAAAAAUAAAAOAf//hIQEBNnZAAAAAAAFAAAADwH//4SEBATZ2QAAAAAABQAAABAB//9CQkJCQkIAAAAAAAUAAAASAf//////////AAAAAAAFAAAAEwH//zU1NTU1NQAAAAAABQAAABQB//9/f39/f38AAAAAAAA=",
+    "Version": 1,
+    "Widgets": [
+        {
+            "SplitterVertical": {
+                "State": "AAAA/wAAAAEAAAADAAAANQAABM0AAAAaAP////8BAAAAAgA=",
+                "Widgets": [
+                    {
+                        "SplitterHorizontal": {
+                            "State": "AAAA/wAAAAEAAAAEAAAAggAAAEsAAAC/AAAGxgD/////AQAAAAEA",
+                            "Widgets": [
+                                {
+                                    "PlayerControls": {
+                                    }
+                                },
+                                {
+                                    "PlaylistControls": {
+                                    }
+                                },
+                                {
+                                    "VolumeControls": {
+                                        "Mode": 3
+                                    }
+                                },
+                                {
+                                    "SeekBar": {
+                                        "ElapsedTotal": true,
+                                        "ShowLabels": true
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "SplitterHorizontal": {
+                            "State": "AAAA/wAAAAEAAAACAAAAyQAAA6oA/////wEAAAABAA==",
+                            "Widgets": [
+                                {
+                                    "SplitterVertical": {
+                                        "State": "AAAA/wAAAAEAAAADAAACSgAAACAAAADnAP////8BAAAAAgA=",
+                                        "Widgets": [
+                                            {
+                                                "TabStack": {
+                                                    "Position": "North",
+                                                    "State": "Directory List\u001fSelection Info",
+                                                    "Widgets": [
+                                                        {
+                                                            "SplitterVertical": {
+                                                                "State": "AAAA/wAAAAEAAAABAAADFwD/////AQAAAAIA",
+                                                                "Widgets": [
+                                                                    {
+                                                                        "LibraryTree": {
+                                                                            "Grouping": 2,
+                                                                            "ID": "90994441d0c94d12a138fce161cc630f",
+                                                                            "State": "AAAABHja+////38ACfoD/Q=="
+                                                                        }
+                                                                    }
+                                                                ]
+                                                            }
+                                                        },
+                                                        {
+                                                            "SelectionInfo": {
+                                                                "AlternatingRows": true,
+                                                                "Options": 23,
+                                                                "ShowHeader": true,
+                                                                "ShowHorizontalScrollbar": false,
+                                                                "ShowVerticalScrollbar": true,
+                                                                "State": "AAAA/wAAAAAAAAABAAAAAQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcsAAAACAAAAAQAAAAAAAAAAAAAAAGT/////AAAAhAAAAAAAAAACAAAAigAAAAEAAAAAAAABQQAAAAEAAAAAAAAD6AAAAABkAAAAAA=="
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "SearchBar": {
+                                                    "AutoSearch": false,
+                                                    "SearchMode": 0,
+                                                    "Widgets": "90994441d0c94d12a138fce161cc630f"
+                                                }
+                                            },
+                                            {
+                                                "TabStack": {
+                                                    "Position": "North",
+                                                    "State": "Artwork Panel\u001fLyrics",
+                                                    "Widgets": [
+                                                        {
+                                                            "ArtworkPanel": {
+                                                                "CoverAlignment": 132,
+                                                                "CoverType": 0,
+                                                                "KeepAspectRatio": true
+                                                            }
+                                                        },
+                                                        {
+                                                            "Lyrics": {
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            }
+                                        ]
+                                    }
+                                },
+                                {
+                                    "SplitterVertical": {
+                                        "State": "AAAA/wAAAAEAAAACAAAEEAAAALkA/////wEAAAACAA==",
+                                        "Widgets": [
+                                            {
+                                                "PlaylistTabs": {
+                                                    "Widgets": [
+                                                        {
+                                                            "Playlist": {
+                                                                "Columns": "8:132|3|0:2|1|7:2|2|5|11|12|18|22",
+                                                                "HeaderState": "AAAAxXjaY2Bg4GZgYBBhgAATID4MxM5A3A7El4DYFYh9gVgLKs4NVcsIxKxAzAzETEDMBsRcQMwOxJxAzAHELCD19lOv5sxPOqNqf+VGw26754r2ay5ErCh2TLU/te9M3PP7m+w3hcw6zLzA0P5QuaHOi9zP9mfWPBL+tLnLftO1f0+8o//Yb3UVCljwt8Z+uevFklhxN/tNniqTPFUmgxzA8B8IAFrcNTM=",
+                                                                "ID": "697af341576e475a8abd47b8908aedfd",
+                                                                "Preset": 0,
+                                                                "SingleMode": false
+                                                            }
+                                                        }
+                                                    ]
+                                                }
+                                            },
+                                            {
+                                                "WaveBar": {
+                                                    "ElapsedTotal": false,
+                                                    "ShowLabels": false
+                                                }
+                                            }
+                                        ]
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "StatusBar": {
+                        }
+                    }
+                ]
+            }
+        }
+    ],
+    "WindowSize": {
+        "Height": 954,
+        "Width": 1152
+    }
+}
